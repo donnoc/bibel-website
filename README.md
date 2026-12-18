@@ -13,6 +13,8 @@ index.html               Hilfe und Kontakt (Support-URL im App Store)
 datenschutz/index.html   Datenschutzerklärung (Datenschutz-URL im App Store und in der App)
 style.css                Aussehen (hell und dunkel)
 icon.png                 App-Symbol
+favicon.ico, icon-192.png  Icon im Browser-Tab (aus dem App-Icon, abgerundet)
+apple-touch-icon.png     Icon für den Homebildschirm (180 × 180, quadratisch)
 CNAME                    eigene Domain für GitHub Pages
 .nojekyll                Dateien unverändert ausliefern
 ```
